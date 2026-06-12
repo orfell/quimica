@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Proyecto de Investigación - Bioquímica</title>
+
+    <style>
+        html { scroll-behavior: smooth; }
+        body { font-family: Arial, sans-serif; background-color: #dbeeff; margin: 0; padding: 0; }
+        
+        /* Encabezado: fondo azul, texto blanco y centrado */
+        header { background-color: #0b4f8a; color: white; text-align: center; padding: 25px 20px; }
+        header h1 { margin: 0; font-size: 32px; color: white; }
+        header h2 { color: white; font-size: 20px; margin-top: 10px; font-weight: normal; text-align: center; }
+        .autores { font-size: 14px; margin-top: 15px; color: white; text-align: center; }
+        .autores p { color: white; text-align: center; margin: 5px 0; }
+        
+        .contenedor { width: 90%; max-width: 1000px; margin: auto; padding: 20px 0; }
+        .menu { text-align: center; margin-bottom: 20px; background-color: white; padding: 15px; border-radius: 10px; box-shadow: 2px 2px 10px gray; }
+        .menu a { display: inline-block; background-color: #0b4f8a; color: white; padding: 10px 15px; margin: 5px; text-decoration: none; border-radius: 5px; font-size: 14px; }
+        .menu a:hover { background-color: #ea580c; }
+        
+        .caja { background-color: white; margin-bottom: 25px; padding: 25px; border-radius: 10px; box-shadow: 2px 2px 10px gray; }
+        .caja h2 { color: #0b4f8a; text-align: center; border-bottom: 2px solid #dbeeff; padding-bottom: 10px; margin-top: 0; }
+        h3 { color: #ea580c; }
+        p, li { text-align: justify; font-size: 16px; line-height: 1.6; color: #333333; }
+        
+        img.principal { width: 300px; display: block; margin: 15px auto; border-radius: 10px; border: 2px solid #0b4f8a; }
+        .galeria { text-align: center; margin-top: 20px; }
+        .galeria img { width: 220px; height: 160px; margin: 10px; border: 3px solid #0b4f8a; object-fit: cover; border-radius: 5px; }
+        
+        table { width: 100%; border-collapse: collapse; margin-top: 20px; }
+        th, td { border: 1px solid #0b4f8a; padding: 12px; font-size: 15px; }
+        th { background-color: #0b4f8a; color: white; text-align: center; }
+        td { text-align: center; }
+        
+        .contenedor-boton { text-align: center; border-top: 1px dashed #dbeeff; margin-top: 25px; padding-top: 15px; }
+        .btn-inicio { display: inline-block; background-color: #ea580c; color: white; padding: 8px 20px; text-decoration: none; border-radius: 5px; font-size: 14px; font-weight: bold; }
+        
+        /* Pie de página: fondo azul, texto blanco y centrado */
+        footer { background-color: #0b4f8a; color: white; text-align: center; padding: 15px; margin-top: 30px; font-size: 14px; }
+        footer p { color: white; text-align: center; margin: 5px 0; }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Proyecto de Investigación</h1>
+        <h2>Bioquímica del Cuidado Personal y la Estética</h2>
+        <div class="autores">
+            <p><strong>Estudiantes:</strong> Lina Martínez, Juan Mosquera, David Villalba, Nicolas Ruiz</p>
+            <p>Grado 11 - Colegio Champagnat | Junio 2026</p>
+        </div>
+    </header>
+
+    <div class="contenedor">
+        <div class="menu" id="menu-principal">
+            <a href="#introduccion">1. Introducción</a>
+            <a href="#problema">2. Problema</a>
+            <a href="#objetivos">3. Objetivos</a>
+            <a href="#marco">4. Marco</a>
+            <a href="#metodologia">5. Metodología</a>
+            <a href="#resultados">6. Resultados</a>
+            <a href="#glosario">7. Glosario</a>
+            <a href="#bibliografia">8. Bibliografía</a>
+        </div>
+
+        <div class="caja" id="introduccion">
+            <h2>1. Introducción</h2>
+            <img class="principal" src="https://images.unsplash.com/photo-1629909613654-28e377c37b09?w=600" alt="[Imagen de Esquema Bioquímico]">
+            <p>La bioquímica del cuidado personal se fundamenta en la interacción entre los ingredientes activos y la fisiología cutánea. Los compuestos antioxidantes actúan como agentes reductores cruciales, cuya función biológica principal consiste en la cesión de electrones para neutralizar la cascada de radicales libres inducida por factores ambientales. Este mecanismo es esencial para prevenir el daño oxidativo y la degradación de las estructuras dérmicas.</p>
+            <div class="contenedor-boton"><a href="#menu-principal" class="btn-inicio">Inicio</a></div>
+        </div>
+
+        <div class="caja" id="problema">
+            <h2>2. Planteamiento del Problema</h2>
+            <p>La eficacia de los productos cosméticos depende estrechamente de la integridad química de sus principios activos. No obstante, el consumidor promedio desconoce que factores ambientales comunes, tales como la exposición prolongada a altas temperaturas en zonas húmedas o la incidencia de radiación ultravioleta, actúan como catalizadores de degradación oxidativa.</p>
+            <p>Esta problemática se traduce en la siguiente interrogante: <em>"¿De qué manera la exposición a condiciones de estrés ambiental (temperatura y radiación UV) afecta la estabilidad fisicoquímica y compromete la capacidad antioxidante residual de los productos cosméticos de uso tópico?"</em></p>
+            <p>El almacenamiento inadecuado no solo altera las características organolépticas (textura, color y aroma), sino que, más preocupantemente, puede resultar en la inactivación de los compuestos protectores, dejando al usuario final sin la protección frente al daño oxidativo que el producto originalmente garantizaba.</p>
+            <div class="contenedor-boton"><a href="#menu-principal" class="btn-inicio">Inicio</a></div>
+        </div>
+
+        <div class="caja" id="objetivos">
+            <h2>3. Objetivos</h2>
+            <p><strong>Objetivo General:</strong> Evaluar el impacto de variables ambientales (temperatura y radiación UV) sobre la estabilidad fisicoquímica y el potencial antioxidante de productos cosméticos de uso tópico.</p>
+            <p><strong>Objetivos Específicos:</strong></p>
+            <ul>
+                <li><strong>Caracterizar el perfil de degradación:</strong> Identificar y registrar sistemáticamente los cambios organolépticos (color, viscosidad y estabilidad de fases) derivados del estrés térmico y fotolítico.</li>
+                <li><strong>Determinar la capacidad antioxidante residual:</strong> Cuantificar, mediante ensayos redox basados en yodometría, la pérdida de actividad funcional antioxidante en muestras sujetas a condiciones de degradación acelerada.</li>
+                <li><strong>Proponer recomendaciones de almacenamiento:</strong> Establecer directrices basadas en los resultados experimentales para optimizar la conservación de los principios activos y prolongar la vida útil del producto.</li>
+            </ul>
+            <div class="contenedor-boton"><a href="#menu-principal" class="btn-inicio">Inicio</a></div>
+        </div>
+
+        <div class="caja" id="marco">
+            <h2>4. Marco de Referencia</h2>
+            <p>La estabilidad de los productos cosméticos es un parámetro crítico que garantiza la seguridad, eficacia y calidad sensorial desde su fabricación hasta su fecha de caducidad. Este marco se fundamenta en los siguientes pilares:</p>
+            <ul>
+                <li><strong>Estabilidad Fisicoquímica:</strong> Se define como la capacidad de una formulación (emulsión) para mantener sus propiedades físicas y químicas originales bajo condiciones de estrés ambiental, como variaciones de temperatura y exposición a radiación UV.</li>
+                <li><strong>Mecanismos de Degradación:</strong> Factores como la fotooxidación y la hidrólisis aceleran la ruptura de los ingredientes activos, transformando formulaciones complejas en sistemas inestables propensos a la sinéresis o cambios organolépticos.</li>
+                <li><strong>Importancia de los Antioxidantes:</strong> Los agentes antioxidantes en la cosmética actúan como sistemas de defensa química. Su eficacia depende estrictamente de que se mantengan en un estado de reducción capaz de neutralizar especies reactivas de oxígeno (ERO).</li>
+            </ul>
+            <p>Este proyecto se alinea con las directrices técnicas de organismos internacionales como la ONUDI, que establecen que el control de estabilidad es mandatorio para prevenir reacciones adversas cutáneas derivadas de productos degradados.</p>
+            <table>
+                <tr><th>Componente</th><th>Descripción Técnica</th></tr>
+                <tr><td>Emulsión</td><td>Sistema termodinámicamente inestable</td></tr>
+                <tr><td>Cinética química</td><td>Velocidad de degradación por calor</td></tr>
+            </table>
+            <div class="contenedor-boton"><a href="#menu-principal" class="btn-inicio">Inicio</a></div>
+        </div>
+
+        <div class="caja" id="metodologia">
+            <h2>5. Metodología</h2>
+            <p>El estudio se llevó a cabo mediante un diseño experimental controlado durante 7 días, estructurado en las siguientes etapas:</p>
+            <ul>
+                <li><strong>Preparación de Muestras:</strong> Se segmentó el producto cosmético en alícuotas uniformes para asegurar la homogeneidad inicial.</li>
+                <li><strong>Condiciones de Estrés:</strong> Las muestras fueron sometidas a tres escenarios controlados: 40°C (estrés térmico), luz UV constante (estrés fotolítico) y 4°C (conservación refrigerada), utilizando una muestra control en oscuridad y temperatura ambiente.</li>
+                <li><strong>Evaluación Organoléptica:</strong> Se realizaron registros diarios de cambios físicos observables (color, viscosidad y fase de separación o sinéresis).</li>
+                <li><strong>Cuantificación Química:</strong> Se empleó el método de decoloración con yodo, midiendo el tiempo de reacción redox. La velocidad de decoloración fue utilizada como indicador directo para estimar la reserva de capacidad antioxidante residual de cada muestra.</li>
+            </ul>
+            <div class="contenedor-boton"><a href="#menu-principal" class="btn-inicio">Inicio</a></div>
+        </div>
+
+        <div class="caja" id="resultados">
+            <h2>6. Resultados</h2>
+            <p>Tras la fase experimental, se obtuvieron los siguientes hallazgos detallados:</p>
+            <table>
+                <tr><th>Condición</th><th>Cambios Físicos</th><th>Estado Antioxidante</th></tr>
+                <tr><td><strong>Control</strong></td><td>Sin cambios</td><td>Estable (Muy Alto)</td></tr>
+                <tr><td><strong>Refrigeración (4°C)</strong></td><td>Sin cambios</td><td>Estable (Alto)</td></tr>
+                <tr><td><strong>Luz UV</strong></td><td>Color levemente alterado</td><td>Degradado (Moderado)</td></tr>
+                <tr><td><strong>Calor (40°C)</strong></td><td>Sinéresis y mal olor</td><td>Perdido (Nulo)</td></tr>
+            </table>
+            <p>El análisis de los resultados demuestra que la estabilidad fisicoquímica es altamente dependiente del entorno, donde el calor extremo actúa como el principal agente catalizador de la degradación molecular, rompiendo la estructura de la emulsión y eliminando la capacidad reductora de los activos. Esta pérdida de eficacia se hace evidente al observar la decoloración inmediata del yodo en las muestras térmicamente estresadas, comparado con la estabilidad sostenida de los controles.</p>
+            <p>Por otro lado, la radiación UV y la exposición a temperaturas elevadas aceleran procesos oxidativos que transforman ingredientes activos en subproductos potencialmente irritantes. La preservación de las muestras en ambientes refrigerados confirma que el control térmico es la estrategia más eficaz para mitigar la peroxidación lipídica y asegurar que el producto conserve su funcionalidad antioxidante durante el tiempo de vida útil previsto.</p>
+            <div class="contenedor-boton"><a href="#menu-principal" class="btn-inicio">Inicio</a></div>
+        </div>
+
+        <div class="caja" id="glosario">
+            <h2>7. Glosario Técnico</h2>
+            <ul>
+                <li><strong>Alícuota:</strong> Parte proporcional de una muestra que se extrae para un análisis específico, asegurando que sus propiedades químicas sean representativas del total.</li>
+                <li><strong>Cinética Química:</strong> Estudio de las velocidades de las reacciones químicas y los factores que las afectan, esencial para comprender la degradación de los activos.</li>
+                <li><strong>Emulsión:</strong> Sistema coloidal compuesto por dos fases líquidas inmiscibles (agua/aceite), estabilizado por agentes emulsionantes.</li>
+                <li><strong>Fotooxidación:</strong> Proceso degenerativo inducido por la absorción de fotones, que provoca la ruptura de enlaces químicos en las moléculas orgánicas.</li>
+                <li><strong>Organoléptico:</strong> Atributos físicos (color, olor, consistencia, textura) detectables mediante los sentidos, utilizados como indicadores primarios de alteración.</li>
+                <li><strong>Potencial Reductor:</strong> Capacidad de un compuesto para ceder electrones, fundamental para la actividad antioxidante.</li>
+                <li><strong>Sinéresis:</strong> Fenómeno físico de expulsión de fase líquida de un gel o emulsión debido a la contracción de la red estructural.</li>
+                <li><strong>Tópico:</strong> Vía de administración farmacéutica o cosmética destinada a ejercer su acción terapéutica directamente sobre la superficie cutánea.</li>
+            </ul>
+            <div class="contenedor-boton"><a href="#menu-principal" class="btn-inicio">Inicio</a></div>
+        </div>
+
+        <div class="caja" id="bibliografia">
+            <h2>8. Referencias Bibliográficas</h2>
+            <ul>
+                <li>Abizanda, A. (2023). <em>Estabilidad de activos en cosmética natural y control de calidad</em>. Zaragoza: Editorial Universitaria de Zaragoza.</li>
+                <li>Association of Official Analytical Chemists (AOAC). (2020). <em>Official Methods of Analysis: Redox Indicators and Antioxidant Capacity</em>. Washington D.C.</li>
+                <li>Coronado, M., et al. (2015). "Mecanismos de acción de los antioxidantes en la salud humana". <em>Revista Chilena de Nutrición</em>, 42(3), 290-297.</li>
+                <li>González, S. T. (2019). <em>Análisis instrumental de metabolitos secundarios en formulaciones dérmicas</em>. Bogotá: Editorial Universidad Nacional de Colombia.</li>
+                <li>Hernández, R. (2021). <em>Fundamentos de bioquímica aplicada a la estética y farmacología cutánea</em>. Madrid: Editorial Médica Panamericana.</li>
+                <li>Organización de las Naciones Unidas para el Desarrollo Industrial (ONUDI). (2018). <em>Guía técnica de buenas prácticas de manufactura para la industria cosmética</em>. Edición Técnica Internacional.</li>
+                <li>Sánchez, L. (2022). <em>Química física de los sistemas dispersos en productos de cuidado personal</em>. Bogotá: Ediciones Universidad de los Andes.</li>
+            </ul>
+            <div class="contenedor-boton"><a href="#menu-principal" class="btn-inicio">Inicio</a></div>
+        </div>
+    </div>
+
+    <footer>
+        <p>Proyecto de Investigación - Grado 11 - Colegio Champagnat</p>
+    </footer>
+
+</body>
+</html>
